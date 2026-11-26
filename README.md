@@ -39,7 +39,7 @@ A responsive student internship portal built across the EdVyro Full Stack Develo
 ## Project structure
 
 ```text
-edvyro-task-3-integration/
+Change it to EdVyro-Production-Ready-Capstone/
 ├── db/schema.sql
 ├── seed/internships.json
 ├── src/                 # Express app, database, startup and validation
