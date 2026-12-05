@@ -153,7 +153,7 @@ Follow [`docs/WALKTHROUGH-SCRIPT.md`](docs/WALKTHROUGH-SCRIPT.md). Upload the re
 
 ## Submission evidence
 
-- GitHub repository: `https://github.com/Santhoshkumaroffi-28/EdVyro-Internship-Board-Integration`
+- GitHub repository: `https://github.com/Santhoshkumaroffi-28/EdVyro-Production-Ready-Capstone`
 - Live application: _Add after deployment._
 - Test report: `docs/QA-REPORT.md` — fill in actual results.
 - Walkthrough: _Add after recording._
